@@ -1,0 +1,5 @@
+.git
+*.sqlite3
+.env*
+**/__pycache__
+django_concert/static
